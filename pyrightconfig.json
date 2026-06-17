@@ -1,0 +1,6 @@
+{
+  "extraPaths": [
+    "submodules/dino",
+    "submodules/sam3"
+  ]
+}

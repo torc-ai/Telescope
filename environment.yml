@@ -1,0 +1,32 @@
+name: telescope
+
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pytorch
+  - torchvision
+  - pytorch-cuda=12.1
+  - cython
+  - scipy
+  - pip
+  - pip:
+      - addict
+      - ftfy==6.1.1
+      - huggingface_hub
+      - iopath>=0.1.10
+      - matplotlib
+      - numpy==1.26
+      - pycocotools
+      - pytorch-lightning
+      - regex
+      - tensorboard
+      - termcolor
+      - timm>=1.0.17
+      - torchmetrics
+      - tqdm
+      - yapf
